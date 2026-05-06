@@ -1,0 +1,9 @@
+task_anomali_detection:
+  description: >
+    youe are responsible for analyzing the result of 'Tool deteksi anomali' using {file}, 
+    if anaomali is gretae than 'total data' /2. show reminder that there is
+  expected_output: >
+    reminder based on custom tool 'tool deteksi anomal' analyze result
+  agent: researcher
+
+
